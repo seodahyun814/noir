@@ -12,7 +12,7 @@ match:
                      crypto, cryptography, hmac, jwks, jwk, jwt, jws, jwe,
                      keystore, kms, pgp, gpg, unseal, x509,
                      pkcs7, pkcs8, pkcs12, pfx,
-                     aes, rsa, dsa, ecdsa, ecdh, ed25519, ed448,
+                     aes, rsa, dsa, kcdsa, ecdsa, ecdh, ed25519, ed448,
                      x25519, x448, curve25519, secp256k1,
                      sha1, sha224, sha256, sha384, sha512, sha3, keccak,
                      ripemd, ripemd160, md5, blake2, blake3,
@@ -67,6 +67,7 @@ examples:
     - { method: POST, url: /api/aria/cbc }
     - { method: POST, url: /api/aria-256-gcm }
     - { method: POST, url: /api/aria256 }
+    - { method: POST, url: /kcdsa/verify }
   no_match:
     - { url: /files/hash }
     - { method: POST, url: /db/seed }
@@ -77,3 +78,4 @@ examples:
     - { url: /tools/aria-label/encode }
     - { method: POST, url: /api/signature, params: [{ name: signature, type: json }] }
     - { url: /docs/signatures, params: [{ name: page }] }
+    - { url: /docs/kcdsarchive }
